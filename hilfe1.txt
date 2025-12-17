@@ -1,0 +1,69 @@
+BEFEHLE
+
+LDA x
+Laedt den Wert aus Speicheradresse x in den AKKU
+
+LDA #x
+Laedt den Direktwert x in den AKKU
+Nur mit LDA erlaubt
+
+LDA (x)
+Laedt einen Wert indirekt ueber Adresse x
+
+STA x
+Speichert den Inhalt des AKKU in Speicheradresse x
+
+ADD x
+AKKU = AKKU + Wert aus Adresse x
+
+SUB x
+AKKU = AKKU - Wert aus Adresse x
+
+MUL x
+AKKU = AKKU * Wert aus Adresse x
+
+DIV x
+AKKU = AKKU / Wert aus Adresse x
+
+JMP x
+Springt immer zu Zeile x
+
+JNZ x
+Springt zu Zeile x, wenn AKKU ungleich 0 ist
+
+JZE x
+Springt zu Zeile x, wenn AKKU gleich 0 ist
+
+JLE x
+Springt zu Zeile x, wenn AKKU kleiner oder gleich 0 ist
+
+STP
+Beendet das Programm
+
+SPEICHERMOEGLICHKEITEN
+
+WERT
+Eine Zeile mit einer Zahl
+Dient als Speicherzelle
+
+Beispiel:
+5
+
+DIREKTE ADRESSE
+Zugriff auf den Wert in einer Zeile
+
+Beispiel:
+LDA 10
+
+DIREKTWERT (#)
+Fester Zahlenwert im Befehl
+Nur mit LDA erlaubt
+
+Beispiel:
+LDA #3
+
+INDIREKTE ADRESSE ( )
+Die Adresse steht in einer Speicherzelle
+
+Beispiel:
+LDA (10)

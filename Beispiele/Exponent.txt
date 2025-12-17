@@ -1,0 +1,15 @@
+0 JMP 05
+1 5              Basis
+2 4              Exponent
+3 1              Ergebniss
+4 1              -1 rechnen
+5 LDA 02
+6 JZE 14     Bis Exponent "aufgebraucht"    
+7 SUB 4      Exponent -1
+8 STA 02
+9 LDA 03    Basis laden
+10 MUL 01    Multiplikation
+11 STA 03
+12 JMP 05
+13 
+14 STP

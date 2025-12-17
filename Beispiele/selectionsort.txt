@@ -1,0 +1,53 @@
+00 JMP 25
+01 63
+02 25
+03 87
+04 67
+05 67
+06 23
+07 85
+08 67
+09 58
+10 0
+11 0
+12 0 # speicher
+13 1
+14 1 # index
+15 1
+
+21 LDA (14) # aktuelles element laden
+22 JZE 50 # fals listenende erreicht
+23 SUB 12 # mit bisher größter zahl vergleichen
+24 JLE 32 # fals kleiner
+
+25 LDA (14) # aktuelles element laden
+26 STA 12 # speichern
+27 LDA 14 # index laden
+28 STA 11 # aktuell größtes element
+29 ADD 13 # index +1
+30 STA 14 # index aktualisiert
+31 JMP 21 # zurück
+
+32 LDA 14
+33 ADD 13
+34 STA 14
+35 JMP 21
+
+50 LDA (15)
+51 JZE 70
+52 STA (11)
+53 LDA 12
+54 STA (15)
+55 SUB 12
+56 STA 12
+57 LDA 15
+58 ADD 13
+59 STA 14
+60 STA 15
+61 JMP 21
+
+
+
+70 STP
+
+
